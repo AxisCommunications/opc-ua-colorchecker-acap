@@ -20,6 +20,10 @@ matches the reference color or not.
 > Even if this application would fit right into your usecase, its purpose is
 > above all to serve as an example and boilerplate rather than being ready for
 > production.
+>
+> *However, there is at least one officially documented case where this example
+> application is successfully used as-is in production:
+> [Cry over spilled milk no more – Axis cameras to the rescue](https://www.axis.com/for-developers/engineering-at-axis/color-checker).*
 
 ## Example Use Cases
 
