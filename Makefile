@@ -4,7 +4,7 @@ RM ?= rm -f
 ARCHS = aarch64 armv7hf
 
 SDK_PKGS = axevent axparameter fcgi gio-2.0 gio-unix-2.0 vdostream
-OWN_PKGS = opencv4 open62541
+OWN_PKGS = opencv5 open62541
 
 CXXFLAGS += -Os -pipe -std=c++20 -Wall -Werror -Wextra
 CXXFLAGS += $(shell PKG_CONFIG_PATH=$(PKG_CONFIG_PATH) pkg-config --cflags-only-I $(SDK_PKGS))
